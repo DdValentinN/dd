@@ -1,4 +1,4 @@
-# Sèche
+# Build
 
 Appli web de suivi des macros et des séances. Les données restent sur le téléphone.
 
