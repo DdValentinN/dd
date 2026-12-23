@@ -1,7 +1,7 @@
 /* ---------- démarrage ---------- */
 foodsP.then(()=>{if($('q'))showRes($('q').value)});
 const T0=performance.now(),busyUI=()=>$('dlg').open||$('story').open||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName);
-let shown=false;const show=()=>{if(shown)return;shown=true;setTimeout(()=>{hideSplash();render(1)},CALM?0:Math.max(0,1350-(performance.now()-T0)))};
+let shown=false;const show=()=>{if(shown)return;shown=true;setTimeout(()=>{hideSplash();render(1)},CALM?0:Math.max(0,SPL-(performance.now()-T0)))};
 const start=d=>{if(d?.tab){tab=d.tab;Object.assign(C,d.C)}if(prof())show()};
 try{window.claude?.hot?.snapshot(()=>({tab,C}))}catch{}
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
