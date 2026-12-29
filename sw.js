@@ -1,5 +1,5 @@
 /* Hors ligne : tout est gardé sur le téléphone ; changer V à chaque mise à jour. */
-const V='seche-6',F=['./','index.html','style.css','hanken.woff2','pwa.js','icons.js','core.js','ui.js','sport.js','log.js','local.js','art.js','boot.js','aliments.json','manifest.webmanifest','build-180.png','build-192.png','fond.jpg'];
+const V='seche-7',F=['./','index.html','style.css','hanken.woff2','pwa.js','icons.js','core.js','ui.js','sport.js','log.js','local.js','art.js','ppl.js','boot.js','aliments.json','manifest.webmanifest','build-180.png','build-192.png','fond.jpg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('seche-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request)))});

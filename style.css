@@ -120,3 +120,6 @@ nav>div{background:#161617f0}nav .plus{background:var(--ink);color:#0b0b0c;box-s
 
 .wv{color:#35423f}#wc{overflow:visible}.fq summary{list-style:none;display:flex;gap:12px;justify-content:space-between;align-items:center}.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .35s var(--e);margin-right:4px}.fq[open] summary::after{transform:rotate(225deg)}.fq[open] p{animation:lift .5s var(--e)}
 .days button{color:#cbc6bd}#orb svg circle:not(.a){stroke:#3a3a3b}
+
+.goal{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-top:12px;padding:11px 13px;border-radius:14px;background:#ffffff0a;font-size:14px;color:var(--mut)}.goal b{font-size:17px;font-weight:600;color:#f3f0ea}.goal p{width:100%;line-height:1.4}.goal .up{color:#d9b56c;display:flex;gap:6px;align-items:center}
+.nx{font-style:normal;font-size:12px;font-weight:600;margin-left:8px;padding:2px 8px;border-radius:9px;background:#cf5f4333;color:#ef9b84}
