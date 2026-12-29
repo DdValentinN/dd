@@ -39,4 +39,5 @@ const WIN=document.createElement('dialog');WIN.id='win';WIN.setAttribute('aria-l
 /* ouverture : longue une fois par jour, courte ensuite */
 let SPL=1000;{let f=true;try{f=localStorage.getItem('build-vu')!==today();localStorage.setItem('build-vu',today())}catch{}SPL=CALM?0:f?2700:1150;const s=$('splash');s.style.setProperty('--d',f?'2.6s':'1.1s');s.innerHTML=`<img class="lo" src="fond.jpg" alt=""><img class="hi" src="fond.jpg" alt="">${CALM?'':[...Array(12)].map((_,i)=>`<u style="--i:${i};left:${(i*37)%96}%;top:${38+(i*23)%48}%"></u>`).join('')}<b aria-label="Build">${[...'Build'].map((c,i)=>`<span aria-hidden="true" style="--i:${i}">${c}</span>`).join('')}</b>`}
 /* nouvelle version reçue : on recharge seulement si rien n'est en cours */
-if('serviceWorker'in navigator&&navigator.serviceWorker.controller)navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!LV&&!busyUI()&&performance.now()<15000)location.reload()});
+if('serviceWorker'in navigator&&navigator.serviceWorker.controller){let back=performance.now(),due=0;const free=()=>!busyUI()&&!D$.open;document.addEventListener('visibilitychange',()=>{if(!document.hidden)back=performance.now();else if(due&&free())location.reload()});navigator.serviceWorker.addEventListener('controllerchange',()=>{due=1;if(free()&&performance.now()-back<25000)location.reload()})}
+A.maj=b=>PWA.maj(b);
