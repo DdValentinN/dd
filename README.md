@@ -1,5 +1,5 @@
 # Build
 
-Appli web de suivi des macros et des séances. Les données restent sur le téléphone.
+Plan de sèche à suivre : menus, recettes, courses et séances. Fonctionne hors ligne, toutes les données restent sur le téléphone.
 
-Aliments : table Ciqual 2025, Anses. Icônes : Lucide (ISC). Police : Hanken Grotesk (OFL).
+Valeurs nutritionnelles : table Ciqual 2025 (Anses). Icônes : Lucide (ISC). Police : Hanken Grotesk (OFL).
